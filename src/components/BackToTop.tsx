@@ -23,7 +23,7 @@ export function MenuFooter({ restaurantName, brandColor }: MenuFooterProps) {
         <button
           type="button"
           onClick={scrollToTop}
-          className="group inline-flex cursor-pointer items-center gap-2.5 border border-white/30 bg-transparent px-7 py-3.5 text-xs font-medium tracking-[0.22em] text-white uppercase transition-all duration-300 hover:border-white/80 hover:bg-white/10 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+          className="group inline-flex cursor-pointer items-center gap-2.5 rounded-2xl border border-white/30 bg-[#0D0D0D] px-7 py-3.5 text-xs font-medium tracking-[0.22em] text-white uppercase transition-all duration-300 hover:border-white/80 hover:bg-white/10 active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -92,7 +92,7 @@ export function FloatingBackToTop({ ready }: FloatingBackToTopProps) {
       onClick={scrollToTop}
       aria-label="Volver al inicio"
       tabIndex={isShown ? 0 : -1}
-      className={`fixed right-5 bottom-[max(1.5rem,env(safe-area-inset-bottom))] z-30 flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-white/25 bg-[#0D0D0D]/85 text-white shadow-lg backdrop-blur-md transition-all duration-300 hover:border-white/80 hover:bg-white/15 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
+      className={`fixed right-5 bottom-[max(1.5rem,env(safe-area-inset-bottom))] z-30 flex h-11 w-11 cursor-pointer items-center justify-center rounded-2xl border border-white/30 bg-[#0D0D0D]/85 text-white shadow-lg backdrop-blur-md transition-all duration-300 hover:border-white/80 hover:bg-white/15 active:scale-95 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
         isShown
           ? "pointer-events-auto translate-y-0 opacity-100"
           : "pointer-events-none translate-y-3 opacity-0"
